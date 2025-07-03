@@ -2,6 +2,9 @@ from flask import Flask, render_template
 
 app = Flask(__name__)
 
+app.jinja_env.auto_reload = True # ! DEV
+app.config['TEMPLATES_AUTO_RELOAD'] = True # ! DEV
+
 @app.route('/')
 def index():
     return render_template('index.html')
