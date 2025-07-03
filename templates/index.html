@@ -7,7 +7,13 @@
 {% block local_js %}{% endblock %}
 
 {% block body %}
-    <a class="main-link" href="{{ url_for('writing') }}">Writing</a>
-    <a class="main-link" href="{{ url_for('music') }}">Music</a>
-    <a class="main-link" href="{{ url_for('code') }}">Code</a>
+    <div id="main-div">
+        <div class="main-div-row">
+            <a class='main-link' href="{{ url_for('writing') }}">Writing</a>
+            <a class='main-link' href="{{ url_for('music') }}">Music</a>
+        </div>
+        <div class="main-div-row">
+            <a class='main-link' href="{{ url_for('code') }}">Code</a>
+        </div>
+    </div>
 {% endblock %}
