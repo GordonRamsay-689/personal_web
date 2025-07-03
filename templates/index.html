@@ -6,4 +6,8 @@
 
 {% block local_js %}{% endblock %}
 
-{% block body %}{% endblock %}
+{% block body %}
+    <a href="{{ url_for('writing') }}">Writing</a>
+    <a href="{{ url_for('music') }}">Music</a>
+    <a href="{{ url_for('code') }}">Code</a>
+{% endblock %}
