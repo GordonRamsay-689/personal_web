@@ -6,6 +6,14 @@ app = Flask(__name__)
 def index():
     return render_template('index.html')
 
+@app.route('/code')
+def code():
+    return render_template('code.html')
+
+@app.route('/music')
+def music():
+    return render_template('music.html')
+
 @app.route('/writing', methods=["GET", "POST"])
 def writing():
     if request.method == "GET":  # type: ignore 
