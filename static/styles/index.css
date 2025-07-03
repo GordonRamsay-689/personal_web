@@ -19,8 +19,6 @@ body {
 
 #main-div {
     min-width: 100%;
-    
-    background-color: black; /* DEBUG: replace with a background image */
 
     display: flex;
     align-items: center;
@@ -38,7 +36,13 @@ body {
 
 a.main-link {
     color: purple;
-
+    
     font-size: 120px;
     font-family: 'Brush Script MT', cursive;
+}
+
+a.main-link:hover {
+    filter: drop-shadow(15px 14px 6px #ffffff);
+    text-shadow: 2px 2px 50px rgb(245, 223, 142);
+    text-decoration: none;
 }
