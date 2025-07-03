@@ -1,4 +1,44 @@
+html { /* may be moved to shared.css eventually */
+    height: 100%; /* forces body to center of page. otherwise, justify-content has no effect. */
+    
+    display: flex;
+    justify-content: center;
+}
+
 body {
+    align-self: center;
+    min-width: 80%;
+    
     background-color: black;
     background-image: url('../assets/sparkly-green-stars.gif');
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;    
+}
+
+#main-div {
+    min-width: 100%;
+    
+    background-color: black; /* DEBUG: replace with a background image */
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-flow: column nowrap;
+}
+
+.main-div-row {
+    min-width: 100%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+a.main-link {
+    color: purple;
+
+    font-size: 120px;
+    font-family: 'Brush Script MT', cursive;
 }
