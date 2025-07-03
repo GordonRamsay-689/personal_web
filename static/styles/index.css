@@ -10,7 +10,7 @@ body {
     min-width: 80%;
     
     background-color: black;
-    background-image: url('../assets/sparkly-green-stars.gif');
+    background-image: url('../assets/sparkly-green-stars-slowed.gif');
     
     display: flex;
     align-items: center;
@@ -20,6 +20,14 @@ body {
 #main-div {
     min-width: 100%;
 
+    background: url('../assets/circle.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    /* also extends to text. Remove inheritance if possible for more fine grained control of text vs circle shadow. */
+    filter: drop-shadow(5px 14px 6px white);
+    
     display: flex;
     align-items: center;
     justify-content: space-evenly;
@@ -28,7 +36,7 @@ body {
 
 .main-div-row {
     min-width: 100%;
-    
+
     display: flex;
     align-items: center;
     justify-content: space-evenly;
@@ -36,7 +44,8 @@ body {
 
 a.main-link {
     color: purple;
-    
+    text-shadow: 1px 2px 10px rgb(245, 233, 191);
+
     font-size: 120px;
     font-family: 'Brush Script MT', cursive;
 }
@@ -44,5 +53,6 @@ a.main-link {
 a.main-link:hover {
     filter: drop-shadow(15px 14px 6px #ffffff);
     text-shadow: 2px 2px 50px rgb(245, 223, 142);
+
     text-decoration: none;
 }
