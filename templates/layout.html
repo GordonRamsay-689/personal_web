@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title></title>
+
+        <!-- shared / local CSS -->
+        <link rel="stylesheet" href="{{ url_for('static', filename='styles/shared.css') }}">
+        {% block local_css %}{% endblock %}
+
+        <!-- jQuery -->
+        <script src='https://code.jquery.com/jquery-3.7.1.min.js' integrity='sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=' crossorigin='anonymous'></script>
+
+        <!-- shared / local JS -->
+        <script src="{{ url_for('static', filename='scripts/shared.js') }}"></script>
+        {% block local_js %}{% endblock %} <!-- page_name can be set here -->
+    </head>
+    <body>
+        {% block body %}{% endblock %}
+    </body>
+</html>
