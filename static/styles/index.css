@@ -20,18 +20,23 @@ body {
 #main-div {
     min-width: 100%;
 
-    background: url('../assets/circle.png');
-    background-size: contain;
-    background-position: center;
-    background-repeat: no-repeat;
+    /* blends the eclipse and text shadows for a cool effect */
+    filter: drop-shadow(4px 4px 8px white);
 
-    /* also extends to text. Remove inheritance if possible for more fine grained control of text vs circle shadow. */
-    filter: drop-shadow(5px 14px 6px white);
+    position:relative;
+}
+
+#bg-eclipse {
+    position: absolute;
+    z-index: -1; 
+
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+
+    width: 600px; /* todo: make scale based on viewport */
     
-    display: flex;
-    align-items: center;
-    justify-content: space-evenly;
-    flex-flow: column nowrap;
+    filter: drop-shadow(5px 12px 7px white);
 }
 
 .main-div-row {
@@ -51,8 +56,14 @@ a.main-link {
 }
 
 a.main-link:hover {
+    color: white;
+    
     filter: drop-shadow(15px 14px 6px #ffffff);
-    text-shadow: 2px 2px 50px rgb(245, 223, 142);
+    text-shadow: 2px 2px 50px rgb(245, 223, 142);    
 
     text-decoration: none;
+}
+.main-div-row:nth-of-type(2):hover { /* extra drop shadow for the text on the eclipse */
+    /* todo: place on .main-link instead */
+    filter: drop-shadow(1px 1px 8px white);
 }
